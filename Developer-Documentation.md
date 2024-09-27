@@ -36,7 +36,7 @@ Set the dev hub for the package in VS Code to your org
 ### 4. Deploy the project metadata to the target org.
  
 Right-click on the “force-app” folder and select "SFDX: Deploy This Source to Org"
-Setup the rest of the org based on below instructions.
+Setup the rest of the org based on [installation instructions](https://github.com/SFDO-Community/UnsubscribeLink/wiki/Installation).
 As we have already deployed the dev package code, skip the Package installation part.
 
 
