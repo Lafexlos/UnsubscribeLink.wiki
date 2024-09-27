@@ -41,14 +41,14 @@ If you have not already created an Experience Cloud Site you want to host your u
 
 We need to make sure that the users who administer the system or send emails out of Salesforce that require an unsubscribe link have permission to do so.
 
-1. Navigate back to regular Salesforce setup and go to permission sets (Users \>\> Permission Sets).  
+1. Navigate back to the regular Salesforce setup and go to permission sets (Users \>\> Permission Sets).  
 2. Click on **Clone** next to the permission set *Unsubscribe Link.* Name it something like “CUSTOM Unsubscribe Link.”   
 3. Edit it to give read and edit access to the **Email Opt Out** checkbox field on the Contact and/or Lead objects depending on which objects you use.   
    1. [You can learn how to edit a permission set’s field access here.](https://help.salesforce.com/s/articleView?id=sf.users_profiles_fls.htm&type=5)  
 4. Assign the permission set to your system administrators and any other user who will need to include the link in their emails.  
    1. [How to assign a permission set to a user.](https://help.salesforce.com/s/articleView?id=sf.perm_sets_manage_assignments.htm&type=5)
 
-## Create an Organization Wide Email Address, If Applicable {#create-an-organization-wide-email-address,-if-applicable}
+## Create an Organization Wide Email Address, If Applicable
 
 If you plan to send a confirmation email when someone opts out (it will say something like “You successfully unsubscribed.”), then you need an Organization Wide Email Address. [Instructions on how to set that up are here](https://help.salesforce.com/s/articleView?id=sf.emailadmin_manage_orgwide_email_addresses.htm&type=5).
 
@@ -80,13 +80,15 @@ We recommend adding the fields this app uses to your Contact and/or Lead page la
    3. Click the link which should say *Click here to unsubscribe from all email from our organization.* (except it will say the name of your organization\!)   
 4. Test Method 2:  
    1. Add the Unsubscribe Link Contact and Unsubscribe Link Lead to your page layouts. Click on the link from a contact or lead record.  
-5. If you have chosen to allow the recipient to confirm that they want to opt out, the screen will look like this (but note this text has been modified).  
-6. The next page should look like this. (If you said in the custom metadata type that you don’t want a confirmation email, then the last sentence will not appear). ![][image9]  
+5. If you have chosen to allow the recipient to confirm that they want to opt-out, the screen will look like this (but note this text has been modified).  
+6. The next page should look like this. (If you said in the custom metadata type that you don’t want a confirmation email, then the last sentence will not appear). 
+<img width="1079" alt="Exp settings" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site1.png"> 
+  
 7. Look for the confirmation email, if applicable.  
 8. Open the contact record that you emailed and confirm the following:  
    1. Email opt out is now checked.  
    2. There is a new related Unsubscribe record and Status \= Unsubscribed.  
-9. All of the contacts and leads with the same email address should also have Email opt out checked.  
+9. All of the contacts and leads with the same email address should also have Email opt-out checked.  
 10. Uncheck all of the Email Opt Out boxes and test again starting on the Lead object. Select the Unsubscribe Link Lead merge field in your email. Follow the steps above but for the Lead object.
 
 # A Note on Email Templates
