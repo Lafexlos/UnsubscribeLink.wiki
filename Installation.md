@@ -82,7 +82,7 @@ We recommend adding the fields this app uses to your Contact and/or Lead page la
    1. Add the Unsubscribe Link Contact and Unsubscribe Link Lead to your page layouts. Click on the link from a contact or lead record.  
 5. If you have chosen to allow the recipient to confirm that they want to opt-out, the screen will look like this (but note this text has been modified).  
 6. The next page should look like this. (If you said in the custom metadata type that you don’t want a confirmation email, then the last sentence will not appear). 
-<img width="1079" alt="Exp settings" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site1.png"> 
+<img width="1079" alt="Exp settings" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site9.png"> 
   
 7. Look for the confirmation email, if applicable.  
 8. Open the contact record that you emailed and confirm the following:  
