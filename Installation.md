@@ -5,7 +5,7 @@ To install it in a playground, you can use the Playground Start app, click on th
 Or log in to an org here:
 `https://login.salesforce.com/packaging/installPackage.apexp?p0=04taj0000003GRdAAM`
 
-## Set Up Your Experience Site {#set-up-your-experience-site}
+## Set Up Your Experience Site
 
 If you have not already created an Experience Cloud Site you want to host your unsubscribe link on, you need to create a new one. Follow these steps to do so:
 
@@ -15,24 +15,25 @@ If you have not already created an Experience Cloud Site you want to host your u
 4. Enter a Name: “Unsubscribe.”  
 5. Add “Unsubscribe” at the end of the URL. **CAPITALIZE THE U\!\!\!**   
    1. Your settings at this step should look like this:  
-      ![][image1]  
+<img width="1079" alt="Exp settings" src="https://github.com/SFDO-Community/UnsubscribeLink/assets/exp-site1.png"> 
+
 6. Click **Create** and wait for the system to finish creating your new site. It should redirect you to a page that looks like this:  
-   ![][image2]  
+   <img width="1079" alt="Exp settings 2" src="https://github.com/SFDO-Community/UnsubscribeLink/assets/exp-site2.png">  
    1. If it does not, or if you want to navigate to the right place in the future, go back to Setup \>\> Digital Experiences \>\> All Sites, and click **Builder** next to **Unsubscribe.**  
 7. From the new Experience page from step 6, click **Builder**.  
 8. Dismiss the popup welcome window.  
 9. Go to Settings (Gear icon on the left) and check **Guest users can see and interact with the site without logging in.**  
-   ![][image3]  
+   <img width="1079" alt="Exp settings 3" src="https://github.com/SFDO-Community/UnsubscribeLink/assets/exp-site3.png">  
 10. You need to configure the Site’s user profile. On Settings, click on **Unsubscribe Profile**.  
-    ![][image4]  
+    <img width="1079" alt="Exp settings 4" src="https://github.com/SFDO-Community/UnsubscribeLink/assets/exp-site4.png">  
 11. Go to **Enabled Flow Access** or **Flow Access** section. Click **Edit**.  
-    ![][image5]  
+    <img width="1079" alt="Exp settings5" src="https://github.com/SFDO-Community/UnsubscribeLink/assets/exp-site5.png">  
 12. Add four flows with the UnsubscribeLink namespace from the left column to the right. Click **Save**.   
-    ![][image6]  
+    <img width="1079" alt="Exp settings6" src="https://github.com/SFDO-Community/UnsubscribeLink/assets/exp-site6.png">  
 13. Go back to the last browser tab which should still be in the Experience Site Builder (Or navigate back to it, see step 6.a). Click **Publish** in the top right corner.   
-    ![][image7]  
+    <img width="1079" alt="Exp settings7" src="https://github.com/SFDO-Community/UnsubscribeLink/assets/exp-site7.png">  
 14. Click the **Publish** button on the pop-up.  
-15. Click on the icon in the top left that looks like a website. ![][image8]  
+15. Click on the icon in the top left that looks like a website. <img width="1079" alt="Exp settings8" src="https://github.com/SFDO-Community/UnsubscribeLink/assets/exp-site8.png">  
 16. Go to Administration.  
 17. Click **Activate** and then **OK**.
 
@@ -60,13 +61,13 @@ We recommend adding the fields this app uses to your Contact and/or Lead page la
    2. Add the Unsubscribe related list. In the related list editor, add the fields Unsubscribe Email, Created Date, and Status.  
 2. If you don’t know how to update page layouts, then be proud of yourself for getting this far in this complex package installation. [Here are some instructions.](https://www.salesforceben.com/salesforce-page-layouts/)
 
-## Run the Set Up Flow {#run-the-set-up-flow}
+## Run the Set Up Flow
 
 1. Go to Flows in Setup.  
 2. Search for **Unsubscribe Link Setup.**  
 3. Run it and answer the questions.
 
-# Test It Out\! {#test-it-out!}
+# Test It Out\!
 
 1. Wait until you get an email saying that your site has been published (this should happen fairly quickly after you publish for the first time).  
 2. Create one or more test contacts, and a few leads, with your email address. If you’re using existing records with your email address, make sure “Email Opt Out” is unchecked.  
@@ -88,19 +89,19 @@ We recommend adding the fields this app uses to your Contact and/or Lead page la
 9. All of the contacts and leads with the same email address should also have Email opt out checked.  
 10. Uncheck all of the Email Opt Out boxes and test again starting on the Lead object. Select the Unsubscribe Link Lead merge field in your email. Follow the steps above but for the Lead object.
 
-# A Note on Email Templates {#a-note-on-email-templates}
+# A Note on Email Templates
 
-### Lightning Templates {#lightning-templates}
+### Lightning Templates
 
 The app works delightfully well with Lightning templates\! Just select the merge field **Unsubscribe Link Contact** when adding fields from a Contact object, and **Unsubscribe Link Lead** for the Lead object. 
 
-### Classic Templates {#classic-templates}
+### Classic Templates
 
 We have NOT included classic email templates or VisualForce email templates in this version. The merge field does not work in classic templates, but you can recreate it by making a formula field inside your visualforce template that mimics the functionality of the Unsubscribe Link fields. [Here’s info on Visualforce email templates in Classic.](https://help.salesforce.com/s/articleView?id=sf.creating_visualforce_email_templates.htm&type=5) 
 
-# How to Uninstall {#how-to-uninstall}
+# How to Uninstall
 
-## Latest Version  {#latest-version}
+## Latest Version
 
 If you have any records from the Unsubscribe custom object, you’ll lose them by uninstalling.
 
@@ -108,7 +109,7 @@ If you have any records from the Unsubscribe custom object, you’ll lose them b
 2. Remove the flow from the Experience Site page called Unsubscribe. Deactivate your experience site.  
 3. From Setup, search for “Installed Packages” and uninstall.
 
-## Version 3.0 or earlier {#version-3.0-or-earlier}
+## Version 3.0 or earlier
 
 If you have any records from the Unsubscribe custom object, you’ll lose them by uninstalling.
 
@@ -122,14 +123,14 @@ If you have any records from the Unsubscribe custom object, you’ll lose them b
 
 More info to come, but this is an option.
 
-# FYI: What’s New in This Version {#fyi:-what’s-new-in-this-version}
+# FYI: What’s New in This Version
 
 1. Goodbye Site.com and hello Experience Site\!  
 2. Goodbye exposing email addresses in the URL. That data is now gone and only the contact or lead ID is included in the link.   
 3. Goodbye confirmation page and hello one-click opt out\! (This is optional but highly recommended).   
 4. Option: you can allow your recipients to type in their email address if the Unsubscribe Link doesn’t work with their email security settings. Be warned that this allows anyone with the link and any email address of your contact or lead to unsubscribe that email address. 
 
-# To Do List {#to-do-list}
+# To Do List
 
 Changes needed or wanted:
 
