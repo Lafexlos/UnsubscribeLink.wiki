@@ -4,11 +4,11 @@
 
 You need all these things set up before proceeding.
 
-Install [Github Desktop](https://desktop.github.com/download/), if you do not have a different preferred way of cloning a github repository. 
-Install [Salesforce CLI](https://developer.salesforce.com/tools/salesforcecli)
-Install [VS Code](https://code.visualstudio.com/)
-In VS Code, install [Salesforce Extension Pack](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode)
-A Developer org or Trailhead playground, where you have reset and know the password.
+* Install [Github Desktop](https://desktop.github.com/download/), if you do not have a different preferred way of cloning a github repository. 
+* Install [Salesforce CLI](https://developer.salesforce.com/tools/salesforcecli)
+* Install [VS Code](https://code.visualstudio.com/)
+* In VS Code, install [Salesforce Extension Pack](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode)
+* A Developer org or Trailhead playground, where you have reset and know the password.
 
 ## How to install UnsubscribeLink from the source code
 
