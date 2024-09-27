@@ -33,7 +33,7 @@ If you have not already created an Experience Cloud Site you want to host your u
 13. Go back to the last browser tab which should still be in the Experience Site Builder (Or navigate back to it, see step 6.a). Click **Publish** in the top right corner.   
     <img width="1079" alt="Exp settings7" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site7.png">  
 14. Click the **Publish** button on the pop-up.  
-15. Click on the icon in the top left that looks like a website. <img width="1079" alt="Exp settings8" src="https://github.com/SFDO-Community/UnsubscribeLink/assets/exp-site8.png">  
+15. Click on the icon in the top left that looks like a website. <img width="1079" alt="Exp settings8" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site8.png">  
 16. Go to Administration.  
 17. Click **Activate** and then **OK**.
 
