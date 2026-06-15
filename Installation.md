@@ -15,25 +15,25 @@ If you have not already created an Experience Cloud Site you want to host your u
 4. Enter a Name: “Unsubscribe.”  
 5. Add “Unsubscribe” at the end of the URL. **CAPITALIZE THE U\!\!\!**   
    1. Your settings at this step should look like this:  
-<img width="1079" alt="Exp settings" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site1.png"> 
+   <img width="800" alt="Exp settings" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site1.png"> 
 
 6. Click **Create** and wait for the system to finish creating your new site. It should redirect you to a page that looks like this:  
-   <img width="1079" alt="Exp settings 2" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site2.png">  
+   <img width="800" alt="Exp settings 2" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site2.png">  
    1. If it does not, or if you want to navigate to the right place in the future, go back to Setup \>\> Digital Experiences \>\> All Sites, and click **Builder** next to **Unsubscribe.**  
 7. From the new Experience page from step 6, click **Builder**.  
-8. Dismiss the popup welcome window.  
+8. Dismiss the pop-up welcome window.  
 9. Go to Settings (Gear icon on the left) and check **Guest users can see and interact with the site without logging in.**  
-   <img width="1079" alt="Exp settings 3" src="https://github.com/SFDO-Community/UnsubscribeLink//blob/main/assets/exp-site3.png">  
+   <img width="800" alt="Exp settings 3" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site3.png">  
 10. You need to configure the Site’s user profile. On Settings, click on **Unsubscribe Profile**.  
-    <img width="1079" alt="Exp settings 4" src="https://github.com/SFDO-Community/UnsubscribeLink//blob/main/assets/exp-site4.png">  
+    <img width="800" alt="Exp settings 4" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site4.png">  
 11. Go to **Enabled Flow Access** or **Flow Access** section. Click **Edit**.  
-    <img width="1079" alt="Exp settings5" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site5.png">  
+    <img width="800" alt="Exp settings 5" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site5.png">  
 12. Add four flows with the UnsubscribeLink namespace from the left column to the right. Click **Save**.   
-    <img width="1079" alt="Exp settings6" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site6.png">  
+    <img width="800" alt="Exp settings 6" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site6.png">  
 13. Go back to the last browser tab which should still be in the Experience Site Builder (Or navigate back to it, see step 6.a). Click **Publish** in the top right corner.   
-    <img width="1079" alt="Exp settings7" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site7.png">  
+    <img width="800" alt="Exp settings 7" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site7.png">  
 14. Click the **Publish** button on the pop-up.  
-15. Click on the icon in the top left that looks like a website. <img width="1079" alt="Exp settings8" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site8.png">  
+15. Click on the icon in the top left that looks like a website. <img width="800" alt="Exp settings 8" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site8.png">  
 16. Go to Administration.  
 17. Click **Activate** and then **OK**.
 
