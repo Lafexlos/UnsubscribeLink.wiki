@@ -23,7 +23,7 @@ Send an email to anyone from inside Salesforce and include an unsubscribe link r
 
 The UnsubscribeLink can be installed in two methods:
  
-1. [As standard package](https://github.com/SFDO-Community/UnsubscribeLink/wiki/Installation) (For end users & Admins)
+1. [As standard package](https://github.com/SFDO-Community/UnsubscribeLink/wiki/Installation) (For end users & admins)
 2. [As a metadata source code](https://github.com/SFDO-Community/UnsubscribeLink/wiki/Developer-Documentation) (for developers)
 
 # Known Issues
