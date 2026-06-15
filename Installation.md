@@ -1,7 +1,7 @@
 # Installation
 
 Install the package in a Trailhead playground, Sandbox or Production.  
-To install it in a playground, you can use the Playground Start app, click on the Install a Package, and paste in the package ID `04taj0000003GRdAAM`
+To install it in a playground, you can use the Playground Start app, click on the Install a Package, and paste in the package ID `04taj0000003GRdAAM`  
 Or log in to an org here:
 `https://login.salesforce.com/packaging/installPackage.apexp?p0=04taj0000003GRdAAM`
 
