@@ -26,6 +26,14 @@ The UnsubscribeLink can be installed in two methods:
 1. [As standard package](https://github.com/SFDO-Community/UnsubscribeLink/wiki/Installation) (For end users & admins)
 2. [As a metadata source code](https://github.com/SFDO-Community/UnsubscribeLink/wiki/Developer-Documentation) (for developers)
 
+Email deliverability settings are not explicitly described/outlined in the installation
+
+# FAQs
+
+(examples - doc to be created)
+1. If the recipient email shows no unsubscribe link, the incorrect merge field may have been used - For a Contact the merge field 'Unsubscribe Link Contact' ({{{Recipient.UnsubscribeLnk__Unsubscribe_Link_Contact__c}}}) should be used. For Leads, the merge field 'Unsubscribe Link Lead' ({{{Recipient.UnsubscribeLnk__Unsubscribe_Link_Lead__c}}}) should be used. If the incorrect merge field is used, there will be a blank space in the email.
+2. If the recipient email shows a full URL that links to the Unsubscribe Link Quick page, the incorrect merge field may have been used. 'Part1 Unsubscribe Link' merge field ({{{Recipient.UnsubscribeLnk__Part1_Unsubscribe_Link__c}}}) will be unsuccessful at unsubscribing, but may appear successful to the recipient.
+
 # Known Issues
 
 ### Missing unsubscribe folder
