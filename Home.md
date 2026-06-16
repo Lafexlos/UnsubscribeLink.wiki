@@ -10,7 +10,7 @@ Currently transitioned to Salesforce Commons.
 
 Send an email to anyone from inside Salesforce and include an unsubscribe link right in the email! This app will find all contacts and leads with that email address and mark them “Email opt out.” It will also create an Unsubscribe (custom object) object so you can track unsubscribes over time. 
 
-<img width="1500" height="600" alt="Data flow diagram 3 2 drawio" src="https://github.com/user-attachments/assets/9abf5edf-12d4-4969-a52b-cae6515ef2c7" />
+<img width="1000" height="500" alt="Data flow diagram 3 2 drawio" src="https://github.com/user-attachments/assets/9abf5edf-12d4-4969-a52b-cae6515ef2c7" />
 
 # Requirements
 
