@@ -30,9 +30,13 @@ Email deliverability settings are not explicitly described/outlined in the insta
 
 # FAQs
 
-(examples - doc to be created)
+(examples to be included - doc to be created)
+
 1. If the recipient email shows no unsubscribe link, the incorrect merge field may have been used - For a Contact the merge field 'Unsubscribe Link Contact' ({{{Recipient.UnsubscribeLnk__Unsubscribe_Link_Contact__c}}}) should be used. For Leads, the merge field 'Unsubscribe Link Lead' ({{{Recipient.UnsubscribeLnk__Unsubscribe_Link_Lead__c}}}) should be used. If the incorrect merge field is used, there will be a blank space in the email.
+
 2. If the recipient email shows a full URL that links to the Unsubscribe Link Quick page, the incorrect merge field may have been used. 'Part1 Unsubscribe Link' merge field ({{{Recipient.UnsubscribeLnk__Part1_Unsubscribe_Link__c}}}) will be unsuccessful at unsubscribing, but may appear successful to the recipient.
+
+3. If more than one email matches the unsubscribed email address - ALL will be unsubscribed after clicking the link. This is a point-in-time update, so if a new Contact/Lead is created that will not default to unsubscribed. Note that only the triggering record will get a related Unsubscribe record <should this be the case? should all updated contacts/leads get an unsubscribe record for governance?>
 
 # Known Issues
 
