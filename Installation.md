@@ -50,7 +50,7 @@ If you have not already created an Experience Cloud Site you want to host your u
 16. Go to Administration.  
 17. Click **Activate** and then **OK**.
 
-## Clone, Edit and Assign Permission Set {#clone,-edit-and-assign-permission-set}
+## Clone, Edit and Assign Permission Set 
 
 We need to make sure that the users who administer the system or send emails out of Salesforce that require an unsubscribe link have permission to do so.
 
@@ -65,7 +65,7 @@ We need to make sure that the users who administer the system or send emails out
 
 If you plan to send a confirmation email when someone opts out (it will say something like “You successfully unsubscribed.”), then you need an Organization Wide Email Address. [Instructions on how to set that up are here](https://help.salesforce.com/s/articleView?id=sf.emailadmin_manage_orgwide_email_addresses.htm&type=5).
 
-## Strongly suggested updates: Page Layouts and Fields {#strongly-suggested-updates:-page-layouts-and-fields}
+## Strongly suggested updates: Page Layouts and Fields 
 
 We recommend adding the fields this app uses to your Contact and/or Lead page layouts. 
 
@@ -138,7 +138,7 @@ If you have any records from the Unsubscribe custom object, you’ll lose them b
    2. Deactivate the site. [Sorry but you are unable to delete Force.com Sites.](https://help.salesforce.com/articleView?id=000325264&type=1&mode=1)  
 3. From Setup, search for “Installed Packages” and uninstall.
 
-# Optional: Add the Unsubscribe Page to an Existing Site {#optional:-add-the-unsubscribe-page-to-an-existing-site}
+# Optional: Add the Unsubscribe Page to an Existing Site
 
 More info to come, but this is an option.
 
