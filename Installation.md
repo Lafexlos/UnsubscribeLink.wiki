@@ -89,7 +89,8 @@ To be able to compose and send emails from the Activity Component, navigate to t
 1. Wait until you get an email saying that your site has been published (this should happen fairly quickly after you publish for the first time).  
 2. Create one or more test contacts, and a few leads, with your email address. If you’re using existing records with your email address, make sure “Email Opt Out” is unchecked.  
 3. Test Method 1:  
-   1. On one of the Contact records, in the Activity Panel, select **Email** and **Compose**. (Or just click on the email address link).   
+   1. On one of the Contact records, in the Activity Panel, select **Email** and **Compose**. (Or just click on the email address link). 
+      0. Ensure the Email Action is in the Page Layout (see Add the email action in order to test heading).
       1. Insert the *Unsubscribe Link* *Contact* merge field into the email by selecting the { } icon.   
       2. Insert the *Unsubscribe Link Contact* field.  
       3. Send the email.   
