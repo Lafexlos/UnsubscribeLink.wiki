@@ -67,12 +67,12 @@ If you plan to send a confirmation email when someone opts out (it will say some
 
 ## Strongly suggested updates: Page Layouts and Fields 
 
-We recommend adding the fields this app uses to your Contact and/or Lead page layouts. 
+We recommend adding the fields this app uses to your Contact and/or Lead page layouts and lightning page. 
 
-1. Edit your Contact and Lead page layouts.  
+1. Edit your Contact and Lead page layouts and lightning page.  
    1. Add the Email Opt Out field.  
    2. Add the Unsubscribe related list. In the related list editor, add the fields Unsubscribe Email, Created Date, and Status.  
-2. If you don’t know how to update page layouts, then be proud of yourself for getting this far in this complex package installation. [Here are some instructions.](https://www.salesforceben.com/salesforce-page-layouts/)
+2. If you don’t know how to update page layouts or your lightning page, then be proud of yourself for getting this far in this complex package installation. [Here are some instructions.](https://www.salesforceben.com/salesforce-page-layouts/)
 
 ## Add the email action in order to test
 To be able to compose and send emails from the Activity Component, navigate to the Page Layout > Mobile & Lightning Actions section and drag the Email Action into the "Salesforce Mobile and Lightning Experience Actions"
@@ -96,7 +96,7 @@ To be able to compose and send emails from the Activity Component, navigate to t
    2. Check your email and open the email you sent.   
    3. Click the link which should say *Click here to unsubscribe from all email from our organization.* (except it will say the name of your organization\!)   
 4. Test Method 2:  
-   1. Add the Unsubscribe Link Contact and Unsubscribe Link Lead to your page layouts. Click on the link from a contact or lead record.  
+   1. Add the Unsubscribe Link Contact and Unsubscribe Link Lead to your page layouts or lightning pages. Click on the link from a contact or lead record.  
 5. If you have chosen to allow the recipient to confirm that they want to opt-out, the screen will look like this (but note this text has been modified).  
 6. The next page should look like this. (If you said in the custom metadata type that you don’t want a confirmation email, then the last sentence will not appear). 
 <img width="1079" alt="Exp settings" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site9.png"> 
