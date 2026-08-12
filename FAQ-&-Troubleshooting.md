@@ -87,6 +87,27 @@ Welcome to the UnsubscribeLink FAQ! If you can't find the answer you're looking 
   <br><br>
 </details>
 
+<details>
+  <summary><b>The Unsubscribe links lands on a page with "Invalid Page" message.</b></summary>
+  <br>
+  <ul>
+    <li> Check the Experience Cloud Site was created in Aura framework instead of Lightning (Aura adds an /s/ to the URL which is used in the link)</li>
+    <li> Check there is page in your site with the url "/unsubscribe". </li>
+  </ul>
+  <br><br>
+</details>
+
+<details>
+  <summary><b>The Unsubscribe links always opens the page "Enter your email to unsubscribe."</b></summary>
+  <br>
+  <ul>
+    <li> Check the flow embedded in the Experience Site page has the input variable varRecId populated with {!varRecId} as this is what passes the URL query parameter into the flow to find the correct Contact/Lead</li>
+    <li> Check Test record has Public Id (Public_Id__c) populated. </li>
+    <li> Check your org is not using Person Accounts, if enabled, then change the Public value with  </li>
+  </ul>
+  <br><br>
+</details>
+
 ## Contributions
 
 <details>
