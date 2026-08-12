@@ -91,10 +91,10 @@ To be able to compose and send emails from the Activity Component, navigate to t
 2. Create one or more test contacts, and a few leads, with your email address. If you’re using existing records with your email address, make sure “Email Opt Out” is unchecked.  
 3. Test Method 1:  
    1. On one of the Contact records, in the Activity Panel, select **Email** and **Compose**. (Or just click on the email address link). 
-      0. Ensure the Email Action is in the Page Layout (see Add the email action in order to test heading).
-      1. Insert the *Unsubscribe Link* *Contact* merge field into the email by selecting the { } icon.   
-      2. Insert the *Unsubscribe Link Contact* field.  
-      3. Send the email.   
+      1. Ensure the Email Action is in the Page Layout (see "Add the email action in order to test" heading).
+      2. Insert the *Unsubscribe Link* *Contact* merge field into the email by selecting the { } icon.   
+      3. Insert the *Unsubscribe Link Contact* field.  
+      4. Send the email.   
    2. Check your email and open the email you sent.   
    3. Click the link which should say *Click here to unsubscribe from all email from our organization.* (except it will say the name of your organization\!)   
 4. Test Method 2:  
