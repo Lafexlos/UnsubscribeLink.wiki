@@ -30,7 +30,19 @@ If you have not already created an Experience Cloud Site you want to host your u
     <img width="800" alt="Exp settings 5" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site5.png">  
 12. Add four flows with the UnsubscribeLink namespace from the left column to the right. Click **Save**.   
     <img width="800" alt="Exp settings 6" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site6.png">  
-13. Go back to the Experience Site Builder (see step 6.a) and create a new Page by clicking the dropdown menu in the "Home" page at the top bar. ![alt](url)
+13. Go back to the Experience Site Builder (see step 6.a) and create a new Page by clicking the dropdown menu in the "Home" page at the top bar. 
+<img width="800" alt="Screenshot 2026-08-12 at 19 09 27" src="https://github.com/user-attachments/assets/2341a8f7-5db6-4160-81b3-0ad6e30de0c4" />
+
+
+   1. Select Standard Page.
+   2. Select a preconfigured page by searching for the "Unsubscribe" page or scroll down until you find it and click Next
+<img width="800" alt="Screenshot 2026-08-12 at 19 22 40" src="https://github.com/user-attachments/assets/8f1fc476-e057-4002-a7e6-4985a9f2d0b3" />
+   
+   
+   3. Give the name "Unsubscribe" and ensure the url reads "unsubscribe" after the / and click create
+<img width="800" alt="Screenshot 2026-08-12 at 19 29 06" src="https://github.com/user-attachments/assets/f94c5f41-1cda-4750-a10b-1e6d5249e801" />
+
+
 14. Go back to the last browser tab which should still be in the Experience Site Builder (Or navigate back to it, see step 6.a). Click **Publish** in the top right corner.   
     <img width="800" alt="Exp settings 7" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site7.png">  
 14. Click the **Publish** button on the pop-up.  
@@ -61,6 +73,10 @@ We recommend adding the fields this app uses to your Contact and/or Lead page la
    1. Add the Email Opt Out field.  
    2. Add the Unsubscribe related list. In the related list editor, add the fields Unsubscribe Email, Created Date, and Status.  
 2. If you don’t know how to update page layouts, then be proud of yourself for getting this far in this complex package installation. [Here are some instructions.](https://www.salesforceben.com/salesforce-page-layouts/)
+
+## Add the email action in order to test
+To be able to compose and send emails from the Activity Component, navigate to the Page Layout > Mobile & Lightning Actions section and drag the Email Action into the "Salesforce Mobile and Lightning Experience Actions"
+<img width="800" alt="Screenshot 2026-08-12 at 19 40 55" src="https://github.com/user-attachments/assets/65b4e6fc-3b18-4cab-998b-5acd2305735d" />
 
 ## Run the Set Up Flow
 
