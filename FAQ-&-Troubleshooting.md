@@ -103,7 +103,7 @@ Welcome to the UnsubscribeLink FAQ! If you can't find the answer you're looking 
   <ul>
     <li> Check the flow embedded in the Experience Site page has the input variable varRecId populated with {!varRecId} as this is what passes the URL query parameter into the flow to find the correct Contact/Lead</li>
     <li> Check Test record has Public Id (Public_Id__c) populated. </li>
-    <li> Check your org is not using Person Accounts, if enabled, then change the Public value with  </li>
+    <li> Check your org is not using Person Accounts, if enabled, then change the Public_Id__c value with the Id from the Unsubscribe Link **without the C at the beginning** eg. from "https://outlookcomnonprofitcloud-dev-ed.develop.my.site.com/Unsubscribe/s/unsubscribe?varRecId=C4b3bf932-8b90-438f-bfb2-6ea53e535454" take "4b3bf932-8b90-438f-bfb2-6ea53e535454" to populate Public_Id__c as Person Accounts Org takes the Account Id instead of the Contact Id </li>
   </ul>
   <br><br>
 </details>
