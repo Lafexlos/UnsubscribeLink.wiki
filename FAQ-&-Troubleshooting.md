@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-Welcome to the UnsubscribeLink FAQ! If you can't find the answer you're looking for, please feel free to [open an issue](https://github.com/SFDO-Community/UnsubscribeLink/issues) or reach us .
+Welcome to the UnsubscribeLink FAQ! If you can't find the answer you're looking for, please feel free to [open an issue](https://github.com/SFDO-Community/UnsubscribeLink/issues)
 
 ---
 
