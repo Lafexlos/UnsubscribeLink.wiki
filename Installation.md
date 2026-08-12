@@ -30,7 +30,8 @@ If you have not already created an Experience Cloud Site you want to host your u
     <img width="800" alt="Exp settings 5" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site5.png">  
 12. Add four flows with the UnsubscribeLink namespace from the left column to the right. Click **Save**.   
     <img width="800" alt="Exp settings 6" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site6.png">  
-13. Go back to the last browser tab which should still be in the Experience Site Builder (Or navigate back to it, see step 6.a). Click **Publish** in the top right corner.   
+13. Go back to the Experience Site Builder (see step 6.a) and create a new Page by clicking the dropdown menu in the "Home" page at the top bar. ![alt](url)
+14. Go back to the last browser tab which should still be in the Experience Site Builder (Or navigate back to it, see step 6.a). Click **Publish** in the top right corner.   
     <img width="800" alt="Exp settings 7" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site7.png">  
 14. Click the **Publish** button on the pop-up.  
 15. Click on the icon in the top left that looks like a website. <img width="800" alt="Exp settings 8" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site8.png">  
