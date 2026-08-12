@@ -23,7 +23,7 @@ Send an email to anyone from inside Salesforce and include an unsubscribe link r
 <img width=75% style="border: 1px solid black;" alt="Screenshot of Setup --> Settings under Digital Experiences" style="border: 2px solid #000000;" src="https://github.com/user-attachments/assets/ab847efa-3f9d-439e-a3d0-352370cfd017" />
 
 
-**You must have a verified No-Reply Organization-Wide Email Address.**
+**You must have a verified No-Reply Organization-Wide Email Address if you plan to send confirmation email.**
 
 _* Note: this can be completed during setup steps or can be completed prior to installation._
 
