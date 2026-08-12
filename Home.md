@@ -14,12 +14,20 @@ Send an email to anyone from inside Salesforce and include an unsubscribe link r
 
 # Requirements
 
-**You must enable Digital Experiences in Setup before installation.**
+**You must enable Digital Experiences in Setup **before** installation.**
 
 * Search for “Experiences” in Setup.
 * Click Settings under Digital Experiences.
 * Enable Experiences. 
 * Save.
+<img width=75% style="border: 1px solid black;" alt="Screenshot of Setup --> Settings under Digital Experiences" style="border: 2px solid #000000;" src="https://github.com/user-attachments/assets/ab847efa-3f9d-439e-a3d0-352370cfd017" />
+
+
+**You must have a verified No-Reply Organization-Wide Email Address.**
+
+_* Note: this can be completed during setup steps or can be completed prior to installation._
+
+<img width=75% style="border: 1px solid black;" alt="Setup --> Organization-wide Email and verify that email is verified and there is an email available as No-Reply" src="https://github.com/user-attachments/assets/b7cac7b7-bfd7-4784-a572-35ca79ef7a07" />
 
 # Installation
 
