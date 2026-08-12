@@ -11,7 +11,8 @@ If you have not already created an Experience Cloud Site you want to host your u
 
 1. In Setup, go to Digital Experiences \>\> All Sites.   
 2. Click **New**.  
-3. On the next page, titled “Choose the Experience You Love”, select **Unsubscribe Link 4.0,** then **Get Started.**   
+3. On the next page, titled “Choose the Experience You Love”, select **Unsubscribe Link 4.0,** then **Get Started.**  
+   1. If you are contributing by cloning the repository instead of installing the package, then create the site using **"Build Your Own (Aura)"** (do not use LWR).
 4. Enter a Name: “Unsubscribe.”  
 5. Add “Unsubscribe” at the end of the URL. **CAPITALIZE THE U\!\!\!**   
    1. Your settings at this step should look like this:  
