@@ -40,7 +40,7 @@ Welcome to the UnsubscribeLink FAQ! If you can't find the answer you're looking 
 
 ---
 
-## Troubleshooting
+# Troubleshooting
 
 <details>
   <summary><b>The unsubscribe link is generating an error. What should I check?</b></summary>
@@ -95,3 +95,5 @@ Welcome to the UnsubscribeLink FAQ! If you can't find the answer you're looking 
   We love contributions! Please check out our <a href="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/CONTRIBUTING.md">Contributing Guidelines</a> to get started. You can help by submitting bug reports, feature requests, or pull requests.
   <br><br>
 </details>
+
+---
