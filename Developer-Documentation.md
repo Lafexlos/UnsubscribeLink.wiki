@@ -25,13 +25,13 @@ cd UnsubscribeLink
 For a scratch org:
 
 ```
-sf org create scratch -f config/project-scratch-def.json -a unsub-dev -v my-devhub --no-namespace -y 30 -w 15 --set-default
+sf org create scratch -f config/project-scratch-def.json -a unsub-dev -v my-devhub --no-namespace -y 30 -w 15
 ```
 
 Replace `my-devhub` with the alias of your Dev Hub. If the CLI isn't logged in to your Dev Hub yet, log in first:
 
 ```
-sf org login web --set-default-dev-hub --alias my-devhub
+sf org login web --alias my-devhub
 ```
 
 - **`--no-namespace`.** `sfdx-project.json` declares the package namespace `UnsubscribeLnk`, but that namespace isn't linked to your Dev Hub, so scratch org creation fails without this flag.
@@ -40,11 +40,17 @@ sf org login web --set-default-dev-hub --alias my-devhub
 For a Developer Edition org or Playground, log in and turn on Digital Experiences:
 
 ```
-sf org login web --alias unsub-dev --set-default
+sf org login web --alias unsub-dev
 sf project deploy start -d config/dev-org-settings -o unsub-dev
 ```
 
 Once Digital Experiences is on, it can't be turned off again. Scratch orgs don't need the second command, because the scratch org definition already turns it on.
+
+Every command on this page names the org with `-o`, so you don't need a default org. If you use the VS Code extension, make this org the default, because the extension's commands use it:
+
+```
+sf config set target-org unsub-dev
+```
 
 ## 3. Deploy the source
 
