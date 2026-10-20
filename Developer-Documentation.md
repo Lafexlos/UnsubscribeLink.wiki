@@ -71,6 +71,8 @@ sf community create -n Unsubscribe -t "Build Your Own" -p Unsubscribe -o unsub-d
 
 The site name and the URL prefix must both be `Unsubscribe`. The links are built from that site name.
 
+`Build Your Own` is the Aura template. Don't use `Build Your Own (LWR)`, because the page and the steps below are for Aura.
+
 The command prints a Job Id. Provisioning takes a few minutes. Wait until this query shows `Complete`:
 
 ```
