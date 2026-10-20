@@ -1,85 +1,122 @@
 # Developer Documentation
 
+This page sets up an org from the source code, so you can change and test the package. To install the released package instead, see [Installation](https://github.com/SFDO-Community/UnsubscribeLink/wiki/Installation).
+
+Allow about 30 minutes. Most of that is waiting for the Experience site to finish provisioning.
+
 ## Prerequisites
 
-You need all these things set up before proceeding.
+- [Salesforce CLI](https://developer.salesforce.com/tools/salesforcecli) (`sf`).
+- Git, or [GitHub Desktop](https://desktop.github.com/download/).
+- Optional: [VS Code](https://code.visualstudio.com/) with the [Salesforce Extension Pack](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode).
+- An org to work in. Use one of these:
+  - **Scratch org (recommended).** You need a Dev Hub. A free Developer Edition org can act as one: Setup > Dev Hub > Enable Dev Hub.
+  - **Developer Edition org or Trailhead Playground.** Turn on Digital Experiences first: Setup > Digital Experiences > Settings > Enable Digital Experiences > Save.
 
-* Install [Github Desktop](https://desktop.github.com/download/), if you do not have a different preferred way of cloning a github repository. 
-* Install [Salesforce CLI](https://developer.salesforce.com/tools/salesforcecli)
-* Install [VS Code](https://code.visualstudio.com/)
-* In VS Code, install [Salesforce Extension Pack](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode)
-* A Developer org or Trailhead playground, where you have reset and know the password.
-
-## How to install UnsubscribeLink from the source code
-
-### 1. Clone the GitHub branch on the local system. 
+## 1. Clone the repository
 
 ```
 git clone https://github.com/SFDO-Community/UnsubscribeLink
+cd UnsubscribeLink
 ```
-Or Clone using Github-Desktop
-https://docs.github.com/en/desktop/adding-and-cloning-repositories/cloning-a-repository-from-github-to-github-desktop
 
-### 2. Authenticate developer or playground org in VS code (if you have not already)
+## 2. Create the org
 
-Using sf command 
-`sf org login web --alias set-alias-for-org`
-
-Or auth with the VS code extension. 
-https://www.apexhours.com/how-to-setup-visual-studio-code-for-salesforce/
-
-### 3. Enable Digital Experiences in your developer or playground org
-
-Setup > Digital Experiences > Settings > Enable Digital Experiences > Save
-Set the dev hub for the package in VS Code to your org
-
-### 4. Deploy the project metadata to the target org.
- 
-Right-click on the “force-app” folder and select "SFDX: Deploy This Source to Org"
-Setup the rest of the org based on [installation instructions](https://github.com/SFDO-Community/UnsubscribeLink/wiki/Installation).
-As we have already deployed the dev package code, skip the Package installation part.
-
-
-## Create a Scratch Org
-
-The UnsubscribeLink is a Salesforce DX project that can deploy to a target org in two methods.
-
-Deploy as metadata using scratch or developer/playground org.
-
-If you are a developer and want to customize or test-drive this app in a scratch org, this repo provides a helper script that allows for Quick Start. Follow bellow commands to set up a new scratch org.
+For a scratch org:
 
 ```
-$ git clone https://github.com/SFDO-Community/UnsubscribeLink
-
-$ cd UnsubscribeLink
-
-$ scripts/dx/dxorg <org alias> <OPTIONAL: days to live for scratch org 1-30. Default 30>
+sf org login web --set-default-dev-hub --alias my-devhub
+sf org create scratch -f config/project-scratch-def.json -a unsub-dev -v my-devhub --no-namespace -y 30 -w 15 --set-default
 ```
-After this script executes the new scratch org will be created from your DevHub and the source code pushed to the new org. At this point you are ready to test and build. Happy blazing new trails.
 
-Now you have new org and this app deployed, what’s next? Here are some documentation resources to get you started if you are new to source-driven development.
+- **`--no-namespace`.** `sfdx-project.json` declares the package namespace `UnsubscribeLnk`, but that namespace isn't linked to your Dev Hub, so scratch org creation fails without this flag.
+- **Language.** If your Dev Hub's default language isn't English, the scratch org inherits that language, and the deploy in step 3 fails. Use a Dev Hub with English as its default language.
 
-### Post Installation requirements
+For a Developer Edition org or Playground:
 
-TBD
+```
+sf org login web --alias unsub-dev --set-default
+```
 
-## How Do You Plan to Deploy Your Changes?
+## 3. Deploy the source
 
-Do you want to deploy a set of changes, or create a self-contained application? Choose a [development model](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models).
+```
+sf project deploy start -o unsub-dev
+sf org assign permset -n Unsubscribe_Link -o unsub-dev
+```
 
-## New to development & VSCode
+To also get the sample email templates:
 
-This [Quick Start: Visual Studio Code for Salesforce Development](https://trailhead.salesforce.com/content/learn/projects/quickstart-vscode-salesforce) on Trailhead can help to learn and set up you VSCode developer tools.
+```
+sf project deploy start -d unpackaged/post -o unsub-dev
+```
 
-## Configure Your Salesforce DX Project
+## 4. Create the Experience site
 
-The `sfdx-project.json` file contains useful configuration information for your project. See [Salesforce DX Project Configuration](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_ws_config.htm) in the _Salesforce DX Developer Guide_ for details about this file.
+The unsubscribe page runs on an Experience Cloud site. The source code doesn't include the site, so you create it yourself.
 
-## Developer Resources
+```
+sf community create -n Unsubscribe -t "Build Your Own" -p Unsubscribe -o unsub-dev
+```
 
-- [Quick Start: Visual Studio Code for Salesforce Development](https://trailhead.salesforce.com/content/learn/projects/quickstart-vscode-salesforce)
-- [Salesforce Extensions Documentation](https://developer.salesforce.com/tools/vscode/)
-- [Salesforce CLI Setup Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_intro.htm)
+The site name and the URL prefix must both be `Unsubscribe`. The links are built from that site name.
+
+Provisioning takes 5 minutes or more. Wait until this query shows `Complete`, or until the site appears under Setup > Digital Experiences > All Sites.
+
+```
+sf data query -o unsub-dev -q "SELECT Status FROM BackgroundOperation ORDER BY CreatedDate DESC LIMIT 1"
+```
+
+## 5. Give the guest user access to the flows
+
+The site's guest profile is called `Unsubscribe Profile`. Guest users can only run flows they are granted one by one.
+
+In Setup, open Profiles > Unsubscribe Profile > Flow Access. Add these flows:
+- `Unsubscribe_Link_Quick`
+- `recordIdBlankFlow`
+- `Unsubscribe_Contacts`
+- `Unsubscribe_Leads`
+
+Don't do this before provisioning in step 4 has finished. If you deploy a profile with this flow access too early, it fails with "duplicate value found".
+
+## 6. Build, publish and activate the page
+
+Open the site in Experience Builder: Setup > Digital Experiences > All Sites > Unsubscribe > Builder.
+
+1. **Add the page.** Create a standard page named `unsubscribe`, so its URL is `/unsubscribe`.
+2. **Add the flow.** Put a Flow component on the page and choose `Unsubscribe_Link_Quick`. Set its `varRecId` input to `{!varRecId}`, which passes in the value from the link's URL.
+3. **Allow guests.** Go to Settings > General and turn on "Guest users can see and interact with the site without logging in".
+4. **Publish.**
+5. **Activate.** Go to Settings > Administration and click Activate. A site that is published but not active still sends guests to the login page.
+
+To check, open `https://<your site domain>/Unsubscribe/s/unsubscribe` in a private browser window. It should load without asking you to log in.
+
+## 7. Run the setup flow
+
+Open Setup > Flows, open `Unsubscribe Link Setup`, and click Run. Don't activate it. The flow:
+- creates the Unsubscribe Link Setup record,
+- can create an org-wide email address for confirmation emails,
+- runs the batches that give every existing Contact and Lead a Public Id and an unsubscribe link.
+
+If you chose confirmation emails, verify the org-wide email address by clicking the link in the email Salesforce sends.
+
+## 8. Turn on Public Ids for new records
+
+Activate the flows `Contact_After_Create_Update_Set_Public_Id` and `Lead_After_Create_Update_Set_Public_Id`. Until you do, new Contacts and Leads get no unsubscribe link.
+
+To test, create a Contact with an email address and open the link in its `Unsubscribe Link Contact` field.
+
+## Run the tests
+
+```
+sf apex run test -o unsub-dev --test-level RunLocalTests --wait 20 --result-format human
+```
+
+The Robot Framework tests live in `robot/Unsubscribe-Link/tests` and run through CumulusCI (`cumulusci.yml`). Pull requests run the SFDO Community standard feature test workflow (`.github/workflows/feature.yml`).
+
+## Developer resources
+
 - [Salesforce DX Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_intro.htm)
 - [Salesforce CLI Command Reference](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference.htm)
-
+- [Quick Start: Visual Studio Code for Salesforce Development](https://trailhead.salesforce.com/content/learn/projects/quickstart-vscode-salesforce)
+- [Development considerations for the guest user](https://github.com/SFDO-Community/UnsubscribeLink/wiki/DEVELOPMENT-CONSIDERATIONS-FOR-GUEST-USER)
