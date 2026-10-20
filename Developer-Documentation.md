@@ -120,8 +120,6 @@ Activate the flows `Contact_After_Create_Update_Set_Public_Id` and `Lead_After_C
 
 To test, create a Contact with an email address and open the link in its `Unsubscribe Url Plain Text` field in a private browser window.
 
-On `main` as of October 2026, this page fails with "Subflow "Unsubscribe_Contacts" is invalid: In the input assignment, ErrorRecipient isn't a variable in the referenced flow". Pull request #239 fixes it.
-
 ## Run the tests
 
 ```
