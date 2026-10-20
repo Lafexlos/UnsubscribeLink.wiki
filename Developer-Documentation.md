@@ -2,8 +2,6 @@
 
 This page sets up an org from the source code, so you can change and test the package. To install the released package instead, see [Installation](https://github.com/SFDO-Community/UnsubscribeLink/wiki/Installation).
 
-Allow about 30 minutes. Most of that is waiting for the Experience site to finish provisioning.
-
 ## Prerequisites
 
 - [Salesforce CLI](https://developer.salesforce.com/tools/salesforcecli) (`sf`).
@@ -72,7 +70,7 @@ The site name and the URL prefix must both be `Unsubscribe`. The links are built
 
 `Build Your Own` is the Aura template. Don't use `Build Your Own (LWR)`, because the page and the steps below are for Aura.
 
-The command prints a Job Id. Provisioning takes a few minutes. Wait until this query shows `Complete`:
+The command prints a Job Id. Provisioning can take a few minutes. Wait until this query shows `Complete`:
 
 ```
 sf data query -o unsub-dev -q "SELECT Status FROM BackgroundOperation WHERE Id = '<Job Id>'"
