@@ -99,7 +99,7 @@ In Experience Builder:
 1. **Add the page.** Open the Pages menu at the top left, then New Page > Standard Page, and pick `Unsubscribe` from the list, which already contains the flow. Set both the name and the URL to `unsubscribe`.
 2. **Allow guests.** Go to Settings > General and tick "Guest users can see and interact with the site without logging in".
 3. **Publish.** Click Publish at the top right, then Publish again in the dialog.
-4. **Activate.** Builder has no activate button. Go to Setup > Digital Experiences > All Sites > Workspaces (next to Unsubscribe) > Administration > Settings, and click Activate. Confirm the browser dialog with OK. A site that is published but not active still sends guests to the login page.
+4. **Activate.** Click the Builder icon at the top left, then Administration > Settings, and click Activate. Confirm the browser dialog with OK. A site that is published but not active still sends guests to the login page.
 
 To check, open `https://<your site domain>/Unsubscribe/s/unsubscribe` in a private browser window. It should load without asking you to log in.
 
