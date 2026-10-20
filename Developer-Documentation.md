@@ -126,7 +126,7 @@ To test, create a Contact with an email address and open the link in its `Unsubs
 sf apex run test -o unsub-dev --test-level RunLocalTests --wait 20 --result-format human
 ```
 
-The Robot Framework tests live in `robot/Unsubscribe-Link/tests` and run through CumulusCI (`cumulusci.yml`). Pull requests run the SFDO Community standard feature test workflow (`.github/workflows/feature.yml`).
+Pull requests run the same Apex tests in a fresh scratch org through the feature test workflow (`.github/workflows/feature.yml`), and need 75% code coverage to pass.
 
 ## Developer resources
 
