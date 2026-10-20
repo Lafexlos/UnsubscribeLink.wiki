@@ -61,7 +61,7 @@ sf project deploy start -o unsub-dev
 sf org assign permset -n Unsubscribe_Link -o unsub-dev
 ```
 
-This deploys only `force-app`. The sample email templates in `unpackaged/post` contain a CumulusCI token and only deploy through CumulusCI, so skip them otherwise.
+The sample email templates in `unpackaged/post` require CumulusCI to deploy. Skip them otherwise.
 
 ## 4. Create the Experience site
 
