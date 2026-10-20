@@ -25,8 +25,13 @@ cd UnsubscribeLink
 For a scratch org:
 
 ```
-sf org login web --set-default-dev-hub --alias my-devhub
 sf org create scratch -f config/project-scratch-def.json -a unsub-dev -v my-devhub --no-namespace -y 30 -w 15 --set-default
+```
+
+Replace `my-devhub` with the alias of your Dev Hub. If the CLI isn't logged in to your Dev Hub yet, log in first:
+
+```
+sf org login web --set-default-dev-hub --alias my-devhub
 ```
 
 - **`--no-namespace`.** `sfdx-project.json` declares the package namespace `UnsubscribeLnk`, but that namespace isn't linked to your Dev Hub, so scratch org creation fails without this flag.
