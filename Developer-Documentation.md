@@ -105,7 +105,7 @@ To check, open `https://<your site domain>/Unsubscribe/s/unsubscribe` in a priva
 
 ## 7. Run the setup flow
 
-Open Setup > Flows, open `Unsubscribe Link Setup`, and click Run. Don't activate it. The flow:
+Open Setup > Flows, open `Unsubscribe Link Setup`, and click Run. The flow:
 - creates the Unsubscribe Link Setup record,
 - can create an org-wide email address for confirmation emails,
 - runs the batches that give every existing Contact and Lead a Public Id and an unsubscribe link.
