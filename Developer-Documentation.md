@@ -11,7 +11,7 @@ Allow about 30 minutes. Most of that is waiting for the Experience site to finis
 - Optional: [VS Code](https://code.visualstudio.com/) with the [Salesforce Extension Pack](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode).
 - An org to work in. Use one of these:
   - **Scratch org (recommended).** You need a Dev Hub. A free Developer Edition org can act as one: Setup > Dev Hub > Enable Dev Hub.
-  - **Developer Edition org or Trailhead Playground.** Step 2 turns on Digital Experiences for you.
+  - **Developer Edition org, Trailhead Playground or sandbox.** Step 2 turns on Digital Experiences for you.
 
 ## 1. Clone the repository
 
@@ -20,7 +20,7 @@ git clone https://github.com/SFDO-Community/UnsubscribeLink
 cd UnsubscribeLink
 ```
 
-## 2. Create the org
+## 2. Create or connect an org
 
 For a scratch org:
 
@@ -37,12 +37,14 @@ sf org login web --alias my-devhub
 - **`--no-namespace`.** `sfdx-project.json` declares the package namespace `UnsubscribeLnk`, but that namespace isn't linked to your Dev Hub, so scratch org creation fails without this flag.
 - **Language.** If your Dev Hub's default language isn't English, the scratch org inherits that language, and the deploy in step 3 fails. Use a Dev Hub with English as its default language.
 
-For a Developer Edition org or Playground, log in and turn on Digital Experiences:
+For a Developer Edition org, Trailhead Playground or sandbox, log in and turn on Digital Experiences:
 
 ```
 sf org login web --alias unsub-dev
 sf project deploy start -d config/dev-org-settings -o unsub-dev
 ```
+
+For a sandbox, add `--instance-url https://test.salesforce.com` to the login command.
 
 Once Digital Experiences is on, it can't be turned off again. Scratch orgs don't need the second command, because the scratch org definition already turns it on.
 
