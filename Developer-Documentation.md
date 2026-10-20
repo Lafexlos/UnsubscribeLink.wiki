@@ -68,7 +68,7 @@ sf community create -n Unsubscribe -t "Build Your Own" -p Unsubscribe -o unsub-d
 
 The site name and the URL prefix must both be `Unsubscribe`. The links are built from that site name.
 
-`Build Your Own` is the Aura template. Don't use `Build Your Own (LWR)`, because the page and the steps below are for Aura.
+`Build Your Own` is the Aura template, and steps 4 to 6 are written for Aura. For an LWR site, see [Using an LWR site instead](#using-an-lwr-site-instead).
 
 The command prints a Job Id. Provisioning can take a few minutes. Wait until this query shows `Complete`:
 
@@ -99,6 +99,42 @@ In Experience Builder:
 4. **Activate.** Click the Builder icon at the top left, then Administration > Settings, and click Activate. Confirm the browser dialog with OK. A site that is published but not active still sends guests to the login page.
 
 To check, open `https://<your site domain>/Unsubscribe/s/unsubscribe` in a private browser window. It should load without asking you to log in.
+
+## Using an LWR site instead
+
+Steps 4 to 6 set up an Aura site. The package also works on an LWR site, with the differences below. Steps 5, 7 and 8 stay the same.
+
+**Create the site.** Use the LWR template. The site name and the URL prefix must still both be `Unsubscribe`.
+
+```
+sf community create -n Unsubscribe -t "Build Your Own (LWR)" -p Unsubscribe -o unsub-dev
+```
+
+**Build the page.** The packaged `Unsubscribe` page template only works on Aura sites, so it isn't offered here. In Experience Builder:
+
+1. Open the Pages menu, then New Page > Standard Page > New Blank Page. Set the name and the URL to `unsubscribe`.
+2. From the Components panel, add the Flow component to the page.
+3. Set Flow to `Unsubscribe Link Quick`, and set `varRecId` to `{!Route.varRecId}`. This passes the `varRecId` URL parameter into the flow.
+
+**Allow guest API access.** LWR sites need one more guest setting than Aura sites. Without it, the page shows "This feature is not currently enabled for this user". Open Workspaces > Administration > Preferences, tick "Allow guest users to access public APIs", and save.
+
+**Publish and activate.** Publish in Experience Builder, then activate the site, as for Aura. Under Settings > General, also tick "Guest users can see and interact with the site without logging in".
+
+**Redirect the old link format.** LWR site URLs have no `/s`, so the page is at `https://<your site domain>/Unsubscribe/unsubscribe`. The package still builds links with `/s/`. Add this redirect so those links reach the page:
+
+```
+sf data create record -o unsub-dev -s SiteRedirectMapping -v "SiteId=<Site Id> Source='/Unsubscribe/s/unsubscribe?varRecId=(recId)' Target='/unsubscribe?varRecId=(recId)' Action=Permanent IsActive=true IsDynamic=true"
+```
+
+LWR creates two Site records. Use the Id of the one whose `UrlPathPrefix` is `Unsubscribe`:
+
+```
+sf data query -o unsub-dev -q "SELECT Id FROM Site WHERE UrlPathPrefix = 'Unsubscribe'"
+```
+
+The rule shows up under Workspaces > Administration > URL Redirects. You can import it there as a CSV instead, but an import replaces every existing redirect on the site.
+
+To check, open a Contact's `Unsubscribe Url Plain Text` link in a private browser window. It should redirect to `/Unsubscribe/unsubscribe` and show the confirm screen. If you're logged in to the org in the same browser, the site runs the flow as you instead of the guest user, so the test doesn't prove that guest access works.
 
 ## 7. Run the setup flow
 
