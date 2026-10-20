@@ -96,11 +96,10 @@ The site's guest profile is called `Unsubscribe Profile`. Guest users can only r
 
 In Experience Builder:
 
-1. **Add the page.** Open the Pages menu at the top left, then New Page > Standard Page > New Blank Page. Pick the "1 full-width column" layout, and set both the name and the URL to `unsubscribe`. Don't use the ready-made "Flow" page, because its URL is fixed to `/flow/:flowName`.
-2. **Add the flow.** Open Components (lightning bolt icon), search for "Flow", and drag the Flow component into the Content region. Choose `Unsubscribe Link Quick`. Set its `varRecId` input to `{!varRecId}`, which passes in the value from the link's URL.
-3. **Allow guests.** Go to Settings > General and tick "Guest users can see and interact with the site without logging in".
-4. **Publish.** Click Publish at the top right, then Publish again in the dialog.
-5. **Activate.** Builder has no activate button. Go to Setup > Digital Experiences > All Sites > Workspaces (next to Unsubscribe) > Administration > Settings, and click Activate. Confirm the browser dialog with OK. A site that is published but not active still sends guests to the login page.
+1. **Add the page.** Open the Pages menu at the top left, then New Page > Standard Page, and pick `Unsubscribe` from the list. Step 3 deployed this page, and it already contains the flow `Unsubscribe Link Quick` with its `varRecId` input set. Set both the name and the URL to `unsubscribe`.
+2. **Allow guests.** Go to Settings > General and tick "Guest users can see and interact with the site without logging in".
+3. **Publish.** Click Publish at the top right, then Publish again in the dialog.
+4. **Activate.** Builder has no activate button. Go to Setup > Digital Experiences > All Sites > Workspaces (next to Unsubscribe) > Administration > Settings, and click Activate. Confirm the browser dialog with OK. A site that is published but not active still sends guests to the login page.
 
 To check, open `https://<your site domain>/Unsubscribe/s/unsubscribe` in a private browser window. It should load without asking you to log in.
 
