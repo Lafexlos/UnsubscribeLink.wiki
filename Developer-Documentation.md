@@ -61,8 +61,6 @@ sf project deploy start -o unsub-dev
 sf org assign permset -n Unsubscribe_Link -o unsub-dev
 ```
 
-The sample email templates in `unpackaged/post` require CumulusCI to deploy. Skip them otherwise.
-
 ## 4. Create the Experience site
 
 The unsubscribe page runs on an Experience Cloud site. The source code doesn't include the site, so you create it yourself.
